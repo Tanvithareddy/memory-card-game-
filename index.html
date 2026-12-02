@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Master Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="game-container">
+
+    <header>
+        <div>
+            <h1>🧠 Memory Master Pro</h1>
+            <p>Train your memory. Build your score. Beat your best!</p>
+        </div>
+
+        <button id="restartBtn">↻ Restart</button>
+    </header>
+
+    <div class="difficulty">
+        <button class="difficulty-btn active" data-level="1">Easy</button>
+        <button class="difficulty-btn" data-level="2">Medium</button>
+        <button class="difficulty-btn" data-level="3">Hard</button>
+    </div>
+
+    <section class="stats">
+
+        <div class="stat">
+            <span>⏱️</span>
+            <small>TIME</small>
+            <strong id="timer">00:00</strong>
+        </div>
+
+        <div class="stat">
+            <span>🎯</span>
+            <small>MOVES</small>
+            <strong id="moves">0</strong>
+        </div>
+
+        <div class="stat">
+            <span>⭐</span>
+            <small>SCORE</small>
+            <strong id="score">1000</strong>
+        </div>
+
+        <div class="stat">
+            <span>❤️</span>
+            <small>LIVES</small>
+            <strong id="lives">10</strong>
+        </div>
+
+        <div class="stat">
+            <span>🔥</span>
+            <small>COMBO</small>
+            <strong id="combo">0</strong>
+        </div>
+
+    </section>
+
+    <section class="powerups">
+
+        <button id="hintBtn">
+            💡 Hint
+            <span id="hintCount">3</span>
+        </button>
+
+        <button id="shuffleBtn">
+            🔀 Shuffle
+            <span id="shuffleCount">2</span>
+        </button>
+
+        <button id="shieldBtn">
+            🛡️ Shield
+            <span id="shieldCount">2</span>
+        </button>
+
+        <button id="pauseBtn">
+            ⏸️ Pause
+        </button>
+
+    </section>
+
+    <section class="game-info">
+
+        <div>
+            <span>LEVEL</span>
+            <strong id="level">1</strong>
+        </div>
+
+        <div>
+            <span>PAIRS</span>
+            <strong id="pairs">0 / 8</strong>
+        </div>
+
+        <div>
+            <span>COINS</span>
+            <strong id="coins">0</strong>
+        </div>
+
+        <div>
+            <span>BEST</span>
+            <strong id="bestScore">0</strong>
+        </div>
+
+    </section>
+
+    <main id="gameBoard" class="game-board"></main>
+
+    <div id="message" class="message">
+        Find all matching pairs!
+    </div>
+
+</div>
+
+<div id="pauseScreen" class="overlay">
+
+    <div class="popup">
+        <h2>⏸️ Game Paused</h2>
+        <button id="resumeBtn">Resume Game</button>
+    </div>
+
+</div>
+
+<div id="winModal" class="overlay">
+
+    <div class="popup">
+
+        <div class="trophy">🏆</div>
+
+        <h2>Excellent!</h2>
+
+        <p>You completed the level!</p>
+
+        <div class="final-stats">
+
+            <div>
+                <span>Score</span>
+                <strong id="finalScore">0</strong>
+            </div>
+
+            <div>
+                <span>Moves</span>
+                <strong id="finalMoves">0</strong>
+            </div>
+
+            <div>
+                <span>Time</span>
+                <strong id="finalTime">00:00</strong>
+            </div>
+
+        </div>
+
+        <button id="nextLevelBtn">Next Level →</button>
+
+    </div>
+
+</div>
+
+<div id="gameOverModal" class="overlay">
+
+    <div class="popup">
+
+        <div class="trophy">💔</div>
+
+        <h2>Game Over</h2>
+
+        <p>You ran out of lives.</p>
+
+        <button id="tryAgainBtn">Try Again</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
